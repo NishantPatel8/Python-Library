@@ -1,0 +1,32 @@
+1. Important of data cleaning in Data science? 
+Ans:    Data cleaning is one of the most important steps in data science. It means fixing or removing incorrect, incomplete, or messy data before analysis. In real life, data is often not perfect. It may have missing values, duplicate entries, or wrong formats. If we use such data directly, the results can be wrong. 
+ 
+Data cleaning helps improve the quality of data. Clean data gives more accurate results and better predictions. For example, if a dataset has missing values and we do not handle them, the model may give incorrect outputs. By cleaning data, we make it reliable. 
+ 
+Another importance of data cleaning is better performance of machine learning models. Models trained on clean data learn better patterns and give higher accuracy. Dirty data can confuse the model and reduce its performance. 
+ 
+Data cleaning also helps in saving time during analysis. If data is organized and correct, it becomes easier to understand and visualize. It also reduces errors during decision-making. 
+ 
+In summary, data cleaning is essential because it improves data quality, increases model accuracy, and helps in making better decisions. 
+ 
+2. Data Visualization Techniques & Best Practices? 
+Ans: Data visualization is the process of showing data in graphical form like charts and graphs. It helps people understand data easily. 
+ 
+Common Visualization Techniques: 
+1. Bar Chart – Used to compare different categories. 
+2. Line Chart – Used to show trends over time. 
+3. Pie Chart – Used to show proportions or percentages. 
+4. Histogram – Used to show data distribution. 
+5. Scatter Plot – Used to show the relationship between two variables. 
+ 
+Best Practices: 
+1. Keep it simple and clear. 
+2. Use proper labels and titles. 
+3. Choose the right chart type. 
+4. Avoid too many colors. 
+5. Highlight important information. 
+6. Make it easy to understand for everyone. 
+ 
+Data visualization helps in better understanding and communication of data. 
+ 
+ 
